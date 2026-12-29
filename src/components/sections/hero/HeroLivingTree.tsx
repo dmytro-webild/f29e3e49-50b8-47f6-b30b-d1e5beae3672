@@ -85,8 +85,8 @@ export default function HeroLivingTree() {
               {/* Soft warm South African plaster living room background */}
               <div className="relative aspect-[16/11] w-full sm:aspect-[16/10.6]">
                 <Media
-                  src="photo://warm sunlit contemporary South African living room with textured cream plaster wall and wooden sideboard"
-                  alt="Warm sunlit contemporary South African living room wall"
+                  src="https://img.b2bpic.net/free-photo/photorealistic-wooden-house-interior-with-timber-decor-furnishings_23-2151263508.jpg"
+                  alt="sunlit contemporary south african living room"
                   className="h-full w-full object-cover object-bottom opacity-85"
                 />
                 <div
