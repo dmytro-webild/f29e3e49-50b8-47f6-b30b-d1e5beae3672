@@ -6,20 +6,20 @@ import { getStudioRequestHref, isAppConfigured, type StudioService } from "@/uti
 
 const STUDIO_IMAGES: Record<StudioService, { src: string; alt: string }> = {
   portrait: {
-    src: "photo://framed botanical tree artwork hanging on a warm cream wall above a wooden console table",
-    alt: "Example of a framed Living Tree Portrait on a warm wall",
+    src: "https://img.b2bpic.net/free-photo/empty-decorative-frames-with-wooden-background_23-2148226762.jpg",
+    alt: "framed botanical tree art on wall",
   },
   lineage: {
-    src: "photo://vintage archival handwritten family letters and historical photographs neatly laid on linen table",
-    alt: "Example of archival family research notes and historical records",
+    src: "https://img.b2bpic.net/free-photo/flower-collage-with-paper-cut-outs_23-2151871806.jpg",
+    alt: "vintage handwritten letters and old photos",
   },
   praises: {
-    src: "photo://open handmade cotton paper journal with calligraphy pen resting on warm oak table",
-    alt: "Example of documented family praises bound on warm cotton paper",
+    src: "https://img.b2bpic.net/free-photo/blank-plain-white-notebook-page-with-stationary_53876-167219.jpg",
+    alt: "open cotton paper journal with pen",
   },
   song: {
-    src: "photo://acoustic guitar resting beside printed lyric sheet on warm sunlit wooden bench",
-    alt: "Example of an original family praise song lyric sheet and acoustic instrument",
+    src: "https://img.b2bpic.net/free-photo/acoustic-guitar-notebook-black-textured-background-top-view_169016-51786.jpg",
+    alt: "acoustic guitar and lyric sheet",
   },
 };
 
@@ -160,8 +160,8 @@ export default function HeirloomStudio() {
 
             <div className="aspect-[16/10] h-full w-full overflow-hidden md:aspect-auto md:min-h-[18rem]">
               <Media
-                src="photo://joyful multigenerational South African family grandmother parents and granddaughter looking at framed family photo together in warm living room"
-                alt="Multigenerational South African family sharing a framed portrait together at home"
+                src="https://img.b2bpic.net/free-photo/front-view-family-celebrating-birthday-together_23-2150572078.jpg"
+                alt="multigenerational south african family looking at photo"
                 loading="lazy"
                 className="h-full w-full object-cover object-center"
               />
